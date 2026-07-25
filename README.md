@@ -19,9 +19,9 @@ I build autonomous systems, computer vision pipelines, and agentic AI tools.
 
 ### Experience
 
-- **Morgan Stanley** — Summer Technology Analyst Intern: legacy platform modernization, MCP server and multi-LLM integrations for an internal agentic chatbot
-- **[UAS-DTU](https://github.com/UASDTU)** — Software Head: CV pipelines (segmentation, ODLC, remote vitals estimation), real-time full-stack GCS for autonomous UAVs
-- **Wirocomm Lab, IIIT-Delhi** — Research Intern: deep RL for traffic signal control (SUMO), 25%+ lower average wait times
+- **Summer Technology Analyst Intern** — Morgan Stanley: legacy platform modernization, MCP server and multi-LLM integrations for an internal agentic chatbot
+- **Software Head** — [UAS-DTU](https://github.com/UASDTU): CV pipelines (segmentation, ODLC, remote vitals estimation), real-time full-stack GCS for autonomous UAVs
+- **Research Intern** — Wirocomm Lab, IIIT-Delhi: deep RL for traffic signal control (SUMO), 25%+ lower average wait times
 
 ### Achievements
 
