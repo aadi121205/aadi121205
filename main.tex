@@ -129,7 +129,7 @@
 
   \resumeItem{Spearheaded the complete lifecycle design, development, and optimization of \textbf{3+ advanced computer vision pipelines}—including Semantic Segmentation, ODLC, and Remote Physiological Signature Estimation—utilizing CNNs and autoencoders, improving detection and classification accuracy by \textbf{20\%+}.}
   \resumeItem{Architected and deployed a robust full-stack web application leveraging Flask, React, DroneKit (Python), Socket.IO, and Docker for real-time image analytics and telemetry visualization, used across \textbf{2 international competitions} and \textbf{5+ field deployments}.}
-\resumeItem{Pioneered research and implementation of state-of-the-art vision architectures, including ViTs, CLIP-based zero-shot models, and advanced CNN backbones, to support rapid medical triage within the \textbf{DARPA Triage Challenge (\$210K in prizes won)}. Integrated reinforcement learning-driven decision modules and multi-modal perception pipelines for casualty prioritization, context-aware scene understanding, and remote patient monitoring under real-world operational constraints.}
+\resumeItem{Led the AI work for rapid medical triage in the \textbf{DARPA Triage Challenge (\$510K in prizes won)}: fine-tuned a \textbf{2B-parameter VLM} with SFT and RFT to assess trauma in each body region, paired it with DensePose for region masking, and built contactless \textbf{heart rate and respiratory rate} estimation from video.}
 
 \resumeItemListEnd
 
@@ -151,9 +151,10 @@
 \resumeSubHeadingListStart
 
 \resumeProjectHeading
-{\textbf{DARPA Triage Challenge (Systems)}}{2024}
+{\textbf{DARPA Triage Challenge (Systems)}}{2024 -- 2026}
 \resumeItemListStart
-  \resumeItem{Secured \textbf{2nd place in Phase 1} (\$60,000) and \textbf{2nd place in Phase 2} (\$150,000) in the DARPA Triage Challenge (Hosted By US DOD)(Non-Funded Category) as a core contributor to UAS-DTU. Outperformed multiple university and industry teams across perception, autonomy, and triage decision-making benchmarks.}
+  \resumeItem{Won \textbf{1st place in Technical Capabilities} (\$300,000) and placed \textbf{3rd overall} at the Finals (Disaster City, Texas, Nov 2026), after \textbf{2nd place in Phase 1} (\$60,000) and \textbf{2nd place in Phase 2} (\$150,000), in the DARPA Triage Challenge (Hosted By US DOD)(Self-Funded Category) as a core contributor to UAS-DTU.}
+  \resumeItem{Outperformed multiple university and industry teams across perception, autonomy, and triage decision-making benchmarks, totalling \textbf{\$510,000} in prizes across all three phases.}
 \resumeItemListEnd
 
 \resumeProjectHeading
@@ -186,14 +187,15 @@
 \resumeItemListEnd
 
 \resumeProjectHeadingTwoLine
-{DARPA Triage Challenge — Reinforcement Learning–Based Triage Decision System}
-{Python, PyTorch, Reinforcement Learning, Multi-Modal AI}
+{DARPA Triage Challenge — VLM Trauma Assessment \& Remote Vitals Pipeline}
+{Python, PyTorch, InternVL, LoRA, SFT/RFT, DensePose, Detectron2, YOLO, OpenCV}
 {Jan 2024 -- Present}
 \resumeItemListStart
-  \resumeItem{Developed reinforcement learning–driven decision modules for autonomous casualty prioritization under uncertain, partially observable disaster environments.}
-  \resumeItem{Integrated \textbf{3 modalities} of perception input—vision-based injury detection (CLIP, ViTs, CNNs), physiological signal estimates, and scene context—into RL state representations.}
-  \resumeItem{Designed reward functions to balance survival probability, response time, and limited resource allocation constraints.}
-  \resumeItem{Evaluated policies in simulated and real-world mission scenarios to enable context-aware triage recommendations with minimal human intervention.}
+  \resumeItem{Built an end-to-end pipeline that classifies trauma in \textbf{7 body regions} (head, torso front/back, both hands, both legs) into \textbf{5 classes} (amputation, open, closed, burn, none), producing one structured JSON verdict per casualty from drone and ground-robot video.}
+  \resumeItem{Fine-tuned a \textbf{2B-parameter VLM (InternVL3.5)} in \textbf{3 stages}: SFT on the ViT and projector so the model could see injuries and map them into the text embedding space, SFT on the decoder so it could reason about those injuries, and RFT on the decoder to sharpen class boundaries.}
+  \resumeItem{Designed a \textbf{two-pass inference} scheme: a geometry pass finds the body regions, then DensePose blacks out everything outside each region. An injury pass, served as a LoRA adapter on the merged model, then classifies each region using both the full and the focused crop.}
+  \resumeItem{Engineered the per-casualty data path: YOLO person detection, DensePose person crops, blur and near-duplicate filtering, and plurality voting across frames. Also fine-tuned DensePose to segment the 7 regions.}
+  \resumeItem{Developed contactless \textbf{heart rate (HR) and respiratory rate (RR)} estimation from video: HR from rPPG skin-color signals and RR from chest-motion signals. These estimates feed the vitals and triage-priority decisions.}
 \resumeItemListEnd
 
 \resumeProjectHeadingTwoLine
