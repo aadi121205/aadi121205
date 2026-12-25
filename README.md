@@ -1,5 +1,9 @@
 <h1 align="center">Aaditya Bhatia</h1>
-<h3 align="center">CS Undergrad @ DTU · Former Summer Technology Analyst @ Morgan Stanley · Software Head @ UAS-DTU</h3>
+<p align="center">
+  🎓 <b>CS Undergrad</b> @ Delhi Technological University<br/>
+  🚁 <b>Software Head</b> @ <a href="https://github.com/UASDTU">UAS-DTU</a><br/>
+  💼 <b>Former Summer Technology Analyst</b> @ Morgan Stanley
+</p>
 
 <p align="center">
   <a href="https://aadityabhatia.com/">Website</a> ·
